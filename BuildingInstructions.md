@@ -1,8 +1,5 @@
 For Emulator (x86) do the following:
 
-* grab source <br>
-`git clone https://github.com/sailfishos/sailfish-browser.git sailfish-browser`
-
 * start MerSDK build engine from SailfishOS SDK gui or VirtualBox Manager
 
 * connect to build engine <br>
@@ -10,6 +7,9 @@ For Emulator (x86) do the following:
 
 * Add repository from OBS since SDK versions of xulrunner and qtmozembed are too old <br>
 `sb2 -t SailfishOS-i486-x86 -m sdk-install -R ssu ar http://repo.merproject.org/obs/nemo:/devel:/mw/latest_i486/ nemo-latest-mw`
+
+* grab source <br>
+`git clone https://github.com/sailfishos/sailfish-browser.git sailfish-browser`
 
 * And then build <br>
 `cd sailfish-browser` <br>
