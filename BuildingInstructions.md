@@ -2,15 +2,15 @@
 
 ## Building for arm (device):
 
-1. grab source (replace user_name with your user name) <br>
+1. Grab source (replace user_name with your user name) <br>
 `# Following path is an example path and used throughout the build instructions.`<br>
 `mkdir -p /home/<user_name>/workspace/sailfishos`<br>
 `cd /home/<user_name>/workspace/sailfishos`<br>
 `git clone https://github.com/sailfishos/sailfish-browser.git sailfish-browser`
 
-2. start MerSDK build engine from SailfishOS SDK or VirtualBox Manager
+2. Start MerSDK build engine from SailfishOS SDK or VirtualBox Manager
 
-3. connect to build engine <br>
+3. Connect to build engine <br>
 `ssh -p 2222 -i ~/SailfishOS/vmshare/ssh/private_keys/engine/mersdk mersdk@localhost `
 
 4. Add 'apps' repository that provides needed middleware libraries; qtmozembed-qt5, embedlite-components-qt5, and xulrunner-qt5 <br>
