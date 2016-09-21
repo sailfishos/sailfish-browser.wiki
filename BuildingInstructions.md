@@ -1,22 +1,39 @@
-For Emulator (x86) do the following:
+# Using [Sailfish OS Application SDK](https://sailfishos.org/wiki/Application_SDK) for building
 
-* start MerSDK build engine from SailfishOS SDK gui or VirtualBox Manager
+## Building for arm (device):
 
-* connect to build engine <br>
-`ssh -p 2222 -i ~/SailfishOS/vmshare/ssh/private_keys/engine/mersdk mersdk@localhost `
-
-* Add repository from OBS since SDK versions of xulrunner and qtmozembed are too old <br>
-`sb2 -t SailfishOS-i486-x86 -m sdk-install -R ssu ar http://repo.merproject.org/obs/nemo:/devel:/mw/latest_i486/ nemo-latest-mw`
-
-* grab source <br>
+1. grab source (replace user_name with your user name) <br>
+`# Following path is an example path and used throughout the build instructions.`<br>
+`mkdir -p /home/<user_name>/workspace/sailfishos`<br>
+`cd /home/<user_name>/workspace/sailfishos`<br>
 `git clone https://github.com/sailfishos/sailfish-browser.git sailfish-browser`
 
-* And then build <br>
-`cd sailfish-browser` <br>
-`mb build -t SailfishOS-i486-x86 rpm/sailfish-browser.spec`
+2. start MerSDK build engine from SailfishOS SDK or VirtualBox Manager
 
-After building rpm packages for i486-x86 are at `~/rpmbuild/RPMS/i586`
+3. connect to build engine <br>
+`ssh -p 2222 -i ~/SailfishOS/vmshare/ssh/private_keys/engine/mersdk mersdk@localhost `
 
-For device just replace SailfishOS-i486-x86 with SailfishOS-armv7hl as target definition for adding repository and for building.
+4. Add 'apps' repository that provides needed middleware libraries; qtmozembed-qt5, embedlite-components-qt5, and xulrunner-qt5 <br>
+`sb2 -t SailfishOS-armv7hl -m sdk-install -R ssu ar apps`<br>
+`sb2 -t SailfishOS-armv7hl -m sdk-install -R zypper ref`
 
-After building rpm packages for armv7hl are at `~/rpmbuild/RPMS/armv7hl`
+5. And then build <br>
+`cd /home/mersdk/share/workspace/sailfishos/sailfish-browser` <br>
+`mb2 -t SailfishOS-armv7hl -s rpm/sailfish-browser.spec build`
+
+After building rpm packages for armv7hl are at `/home/<user_name>/workspace/sailfishos/sailfish-browser/RPMS`.
+
+# Deploy to device:
+
+1. Copy rpm packages to device<br>
+`scp /home/<user_name>/workspace/sailfishos/sailfish-browser/RPMS/* nemo@<device-ip>:`
+
+2. SSH to device
+`ssh nemo@<device-ip>`
+
+3. Install your Sailfish Browser build (will install also dependencies)<br>
+`pkcon install zypper` <br>
+`cd /home/nemo` <br>
+`zypper in sailfish-browser-*`
+
+Please familiarize yourself with [Sailfish OS Application SDK](https://sailfishos.org/wiki/Application_SDK). See also [Sailfish OS Application SDK FAQ](https://sailfishos.org/wiki/Application_SDK_FAQ).
