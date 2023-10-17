@@ -1,4 +1,4 @@
-Building ESR 91 requires quite a few special steps compared to the latest official version (ESR 78). The page provides detailed step-by-step instructions for how to build ESR 91.
+Building ESR 91 requires quite a few special steps compared to the latest official release (ESR 78). This page provides detailed step-by-step instructions for how to build ESR 91.
 
 I've tested these instructions on a clean install of Ubuntu 22.04, but systems, distributions and configurations differ, so if you hit trouble following these instructions please either edit these pages or create an issue.
 
