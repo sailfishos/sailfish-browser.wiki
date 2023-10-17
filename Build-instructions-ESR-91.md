@@ -68,7 +68,7 @@ $ sfdk build -d -p
 $ cd ..
 </pre>
 
-Building NSPR is more convoluted because it's structured as a "dummy" project which OBS understands. You have to restructure the project into something the SDK can understand before building it. The following commands can be used to do this. Note that these commands will commit changes to your local repository that you might want to remove afterwards.
+Building `NSPR` is more convoluted because it's structured as a "dummy" project which OBS understands. You have to restructure the project into something the SDK can understand before building it. The following commands can be used to do this. Note that these commands will commit changes to your local repository that you might want to remove afterwards.
 
 ```sh
 cd nspr
