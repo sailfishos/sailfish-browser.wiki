@@ -43,7 +43,7 @@ sudo zypper -n install clang-libs llvm-libs gcc-c++
 exit
 ```
 
-Depending on whether you're running an aarch64 or an i486 build you may also need to apply, or remove, a [semaphore fix](https://github.com/sailfishos/scratchbox2/commit/3fb3ee274234edac294aa6f700fcb6958b169216):
+Depending on whether you're running an aarch64 or an i486 build you may also need to apply, or remove, a [semaphore fix](https://github.com/sailfishos/scratchbox2/commit/3fb3ee274234edac294aa6f700fcb6958b169216).
 
 ## Step 5: Get the code
 
