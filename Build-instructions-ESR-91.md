@@ -158,19 +158,19 @@ You'll need to `scp` the following packages over to your device and install them
 3. nspr
 4. qtmozembed-qt5
 5. sailfish-browser
-7. sailfish-browser-settings
-8. xulrunner-qt5
-9. xulrunner-qt5-misc
+6. sailfish-browser-settings
+7. xulrunner-qt5
+8. xulrunner-qt5-misc
 
 If you want to perform debugging, you should also install the following:
 
-10. embedlite-components-qt5-debuginfo
-11. embedlite-components-qt5-debugsource
-12. qtmozembed-qt5-debuginfo
-13. qtmozembed-qt5-debugsource
-14. sailfish-browser-debuginfo
-15. sailfish-browser-debugsource
-16. xulrunner-qt5-debuginfo
-17. xulrunner-qt5-debugsource
+9. embedlite-components-qt5-debuginfo
+10. embedlite-components-qt5-debugsource
+11. qtmozembed-qt5-debuginfo
+12. qtmozembed-qt5-debugsource
+13. sailfish-browser-debuginfo
+14. sailfish-browser-debugsource
+15. xulrunner-qt5-debuginfo
+16. xulrunner-qt5-debugsource
 
 That's it! If you run into trouble please edit the steps or submit an issue.
