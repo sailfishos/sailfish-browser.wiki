@@ -35,7 +35,7 @@ Check [instructions for your distribution](https://help.ubuntu.com/community/Swa
 
 ## Step 4: Configure the build engine
 
-For building aarch64 packages the build engine still needs to be able to handle x86 compilation (because the build system builds part of itself). You'll therefore need to install a few packages into your build engine (note: note the build target).
+For building aarch64 packages the build engine still needs to be able to handle x86 compilation (because the build system builds part of itself). You'll therefore need to install a few packages into your build engine (note: not the build target).
 
 ```sh
 sfdk engine exec
