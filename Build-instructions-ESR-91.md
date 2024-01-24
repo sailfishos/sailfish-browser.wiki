@@ -2,6 +2,8 @@ Building ESR 91 requires quite a few special steps compared to the latest offici
 
 I've tested these instructions on a clean install of Ubuntu 22.04, but systems, distributions and configurations differ, so if you hit trouble following these instructions please either edit these pages or create an issue.
 
+Check also https://www.flypig.co.uk/?page=list?&list_id=904&list=gecko which provides more details.
+
 ## Step 1: Install the Sailfish SDK
 
 You'll need a recent Sailfish SDK with a suitable target to build the packages. See the Sailfish OS docs site for [installation instructions](https://docs.sailfishos.org/Tools/Sailfish_SDK/).
