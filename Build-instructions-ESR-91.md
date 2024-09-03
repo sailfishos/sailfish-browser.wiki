@@ -58,6 +58,7 @@ git clone -b sailfishos-esr91 --recurse-submodules --depth 256 https://github.co
 git clone -b sailfishos-esr91 https://github.com/llewelld/qtmozembed.git
 git clone -b sailfishos-esr91 https://github.com/llewelld/embedlite-components.git
 git clone -b sailfishos-esr91 https://github.com/llewelld/sailfish-browser.git
+git clone -b sailfishos-esr91 https://github.com/llewelld/sailfish-components-webview.git
 git clone -b master https://github.com/sailfishos/mapplauncherd-booster-browser
 ```
 
@@ -146,6 +147,10 @@ cd sailfish-browser
 sfdk build -d -p
 cd ..
 
+cd sailfish-components-webview
+sfdk build -d -p
+cd ..
+
 cd mapplauncherd-booster-browser
 sfdk build -d -p
 cd ..
@@ -163,6 +168,7 @@ You'll need to `scp` the following packages over to your device and install them
 6. sailfish-browser-settings
 7. xulrunner-qt5
 8. xulrunner-qt5-misc
+8. sailfish-components-webview-*
 
 If you want to perform debugging, you should also install the following:
 
